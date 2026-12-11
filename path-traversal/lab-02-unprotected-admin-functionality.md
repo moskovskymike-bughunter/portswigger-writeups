@@ -51,5 +51,5 @@ This is a critical `Broken Access Control` vulnerability. An attacker can gain f
 
 ---
 
-**Author:** [Mike Mosolov/moskovskymike-bughunter]  
-**Date:** [12.11.2026]
+**Author:** Mike Mosolov/moskovskymike-bughunter  
+**Date:** 12.11.2026
