@@ -32,5 +32,4 @@ target = os.path.realpath(os.path.join(base, filename))
 
 if not target.startswith(base + os.sep):
     abort(403)
-
-
+```
