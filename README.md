@@ -1,6 +1,3 @@
-# portswigger-writeups
-PortSwigger Web Security Academy writeups — vulnerability, exploit, fix.
-
 # PortSwigger Web Security Academy — Writeups
 
 My solutions and notes for [PortSwigger Web Security Academy](https://portswigger.net/web-security) labs.
