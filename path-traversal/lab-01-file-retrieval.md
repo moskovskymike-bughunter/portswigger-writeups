@@ -33,3 +33,6 @@ target = os.path.realpath(os.path.join(base, filename))
 if not target.startswith(base + os.sep):
     abort(403)
 ```
+
+## Takeaway
+Browsers normalize `../` in URLs, so this payload only works through a proxy like Burp. Test raw requests, not the address bar.
