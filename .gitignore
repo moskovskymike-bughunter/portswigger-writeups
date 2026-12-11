@@ -1,3 +1,14 @@
+# Secrets and artifacts (add on top of the GitHub template)
+.env
+*.key
+*.pem
+session.txt
+cookies.txt
+*.har
+*.pcap
+results/
+reports/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
