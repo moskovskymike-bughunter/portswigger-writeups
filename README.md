@@ -5,9 +5,9 @@ Focused on understanding the vulnerability, the exploit, and the fix — not jus
 
 ## Progress
 
-| Topic | Labs solved | Status |
+| Learning path | Labs solved | Status |
 |-------|-------------|--------|
-| [Path Traversal](./path-traversal/) | 5 | 🟡 In progress |
+| [Server-side vulnerabilities](./path-traversal/) | 5 | 🟡 In progress |
 | [SQL Injection](./sql-injection/) | 0 | ⚪ Not started |
 | [Authentication](./authentication/) | 0 | ⚪ Not started |
 
