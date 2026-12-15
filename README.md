@@ -7,7 +7,7 @@ Focused on understanding the vulnerability, the exploit, and the fix — not jus
 
 | Topic | Labs solved | Status |
 |-------|-------------|--------|
-| [Path Traversal](./path-traversal/) | 1 | 🟡 In progress |
+| [Path Traversal](./path-traversal/) | 5 | 🟡 In progress |
 | [SQL Injection](./sql-injection/) | 0 | ⚪ Not started |
 | [Authentication](./authentication/) | 0 | ⚪ Not started |
 
