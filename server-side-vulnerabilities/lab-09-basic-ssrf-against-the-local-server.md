@@ -2,7 +2,7 @@
 
 **Difficulty:** Apprentice  
 **Topic:** SSRF (Server-Side Request Forgery)  
-**Status:** ⚪ Not solved  
+**Status:** ✅ Solved    
 **Lab:** `https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost`
 
 ## Goal
