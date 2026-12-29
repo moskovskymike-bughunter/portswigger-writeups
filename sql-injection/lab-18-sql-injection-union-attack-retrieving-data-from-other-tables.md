@@ -15,7 +15,7 @@ The `category` parameter is concatenated directly into the SQL query without par
 SELECT name, price, description FROM products WHERE category = '<input>'
 ```
 
-An attacker can append a `UNION SELECT` to pull data from other tables. `UNION` requires matching column count and compatible types — both methods were already described in previous labs.
+An attacker can append a `UNION SELECT` to pull data from other tables. `UNION` requires matching column count and compatible types — both were already described in previous labs and applied here.
 
 ## Exploit
 
