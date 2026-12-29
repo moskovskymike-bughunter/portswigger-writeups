@@ -52,6 +52,7 @@ An attacker can append a `UNION SELECT` to pull data from other tables. `UNION` 
 - Column count (2) and string compatibility were confirmed beforehand, so the payload executes without errors.
 - The application renders both columns in the response, exposing usernames and passwords.
 - `--` comments out the trailing part of the original query.
+- The response contains the `administrator` row, which is then used to log in.
 
 ## Fix
 Use parameterized queries (prepared statements) so user input never becomes part of the SQL code:
@@ -66,4 +67,4 @@ cursor.execute(
 Also validate/whitelist the `category` parameter.
 
 ## Takeaway
-Once the column count and string-compatible columns are known, `UNION SELECT username, password FROM users--` dumps credentials from any table the DB user can read. The `--` comment is what keeps the injected query valid.
+Once the column count and string-compatible columns are known, `UNION SELECT username, password FROM users--` dumps credentials from `user` table. The `--` comment is what keeps the injected query valid.
